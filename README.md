@@ -8,7 +8,7 @@ An interactive **3-page Power BI dashboard** built to monitor operational qualit
 - Track overall **audit volume, sampling coverage, defect rate, and fatal error rate** in real time.
 - Identify **monthly spikes in fatal errors** and compare quality volume across **supervisors**.
 - Spot high-volume/high-defect employee outliers using **Samples vs. Defects** scatter analysis and geographic **Work Location** mapping.
-- Benchmark **auditor sampling consistency** and rank **employee quality performance** fairly.
+- Benchmark **auditor sampling consistency** and rank **employee quality performance** fairly.  
 
 ---
 
