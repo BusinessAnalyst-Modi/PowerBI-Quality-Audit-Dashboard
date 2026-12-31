@@ -78,4 +78,4 @@ An interactive **3-page Power BI dashboard** built to monitor operational qualit
 **Utsav Modi**  
 Business & Data Analytics | Power BI • SQL • Python • Excel  
 - GitHub: [@BusinessAnalyst-Modi](https://github.com/BusinessAnalyst-Modi)
-- LinkedIn: [linkedin.com/in/modi-mba-professional-data-analyst](https://www.linkedin.com/in/modi-mba-professional-data-analyst)
+- LinkedIn: [linkedin.com/in/modi-mba-professional-data-analyst](https://www.linkedin.com/in/modi-mba-professional-data-analyst)  
